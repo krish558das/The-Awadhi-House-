@@ -1,0 +1,5 @@
+{
+  "name": "the awadhi house menu ",
+  "description": "An application that automatically creates a beautiful, guest-ready digital menu by uploading a PDF file. It uses AI to parse the PDF and structure the menu data.",
+  "requestFramePermissions": []
+}
